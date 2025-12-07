@@ -1,4 +1,4 @@
-### Okos Növényfigyelő Rendszer Analóg Mutatóval
+# Okos Növényfigyelő Rendszer Analóg Mutatóval
 
 ## Rövid leírás
 
